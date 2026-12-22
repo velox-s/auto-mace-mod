@@ -1,21 +1,28 @@
-# Auto Mace - Minecraft 1.21 Fabric Mod
+# Auto Mace - Minecraft Fabric Mod (1.21.4)
 
-An intelligent Fabric mod for Minecraft 1.21 that automates optimal mace smash attacks!
+An advanced client-side Minecraft Fabric mod designed for combat enthusiasts who love executing devastating Mace smash attacks. **Auto Mace** automatically detects when you are falling or targeting entities and instantly equips your Mace for maximum smash damage!
 
 ## Features
-- **Smart Smash Automation**: Automatically calculates trajectories, fall distances, and target positioning for maximum mace smash damage.
+
+- **Smart Fall Detection**: Automatically switches to your Mace when falling over 1.2 blocks and looking at a living target.
 - **Multiple Modes**:
-  - `Smart Wind-Charge/Leap`: Automatically jumps and orients towards targets when falling.
-  - `High Altitude Smash`: Focuses on maximizing fall distance and velocity before locking onto targets.
-  - `Target Tracker`: Instant crosshair lock-on for precision mace strikes.
+  - `SMART_FALL`: Switches when falling with a target in range.
+  - `INSTANT_SWITCH`: Instantly equips Mace when attacking or targeting.
+  - `HIGH_DROP`: Reserved for heavy smash drops (>= 2.5 blocks fall distance).
+- **Inventory & Hotbar Support**: Automatically finds your Mace whether it's in your hotbar or main inventory.
 - **Keybindings**:
-  - **M**: Toggle Auto-Mace On/Off (status shown in action bar).
-  - **N**: Cycle through Auto-Mace modes.
+  - `M` (Default): Toggle Auto Mace on/off.
+  - `N` (Default): Cycle through Auto Mace operating modes.
+- **GitHub Actions CI/CD**: Fully automated build workflow generating the release `.jar`.
 
-## Requirements
-- Minecraft 1.21
-- Fabric Loader (>= 0.15.11)
-- Fabric API
+## Keybindings & Controls
 
-## Building
-Run `gradle build` to compile the mod `.jar` file into `build/libs/`.
+| Key | Action |
+| `M` | Toggle Auto Mace ON / OFF |
+| `N` | Switch Auto Mace Mode |
+
+## Installation
+
+1. Install [Fabric Loader](https://fabricmc.net/) for Minecraft 1.21.4.
+2. Install [Fabric API](https://modrinth.com/mod/fabric-api) into your `mods` folder.
+3. Drop the compiled `auto-mace-1.0.0.jar` into your `.minecraft/mods` folder.

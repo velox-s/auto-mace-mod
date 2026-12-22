@@ -1,34 +1,30 @@
 {
   "schemaVersion": 1,
-  "id": "auto_mace",
+  "id": "automace",
   "version": "${version}",
   "name": "Auto Mace",
-  "description": "An intelligent Fabric mod that automates optimal mace smash attacks! Calculates fall distance, target height, wind-charge boosts, or elytra swoop trajectories for massive smash damage.",
+  "description": "Automatically switches to your Mace and triggers optimal smash attacks when falling or striking targets!",
   "authors": [
-    "Freebuff"
+    "Freebuff Agent"
   ],
   "contact": {
-    "homepage": "https://fabricmc.net",
-    "sources": "https://github.com/velox-s/auto-mace"
+    "homepage": "https://github.com/freebuff/auto-mace",
+    "sources": "https://github.com/freebuff/auto-mace"
   },
   "license": "MIT",
-  "icon": "assets/auto_mace/icon.png",
-  "environment": "*",
+  "icon": "assets/automace/icon.png",
+  "environment": "client",
   "entrypoints": {
-    "main": [
-      "com.example.automace.AutoMaceMod"
-    ],
     "client": [
       "com.example.automace.AutoMaceClient"
     ]
   },
   "mixins": [
-    "auto_mace.mixins.json"
+    "automace.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.15.11",
+    "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
-    "icon": "assets/auto_mace/icon.png",
-    "minecraft": "~1.21"
+    "minecraft": "~${minecraft_version}"
   }
 }
